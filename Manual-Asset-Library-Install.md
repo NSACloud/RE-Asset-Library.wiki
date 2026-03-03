@@ -11,14 +11,14 @@ Make sure you're on the latest version of both RE Mesh Editor and RE Asset Libra
 ## Asset Library Manual Installation:
 1. Download the .reassetlib file from the download mirror link above.
 
-2. In the blender preferences, under interface, enable developer extras.
+2. In the Blender preferences, under Interface, enable **Developer Extras**.
 
 <img width="875" height="281" alt="Image" src="https://github.com/user-attachments/assets/160628a7-a40a-43c8-ab3e-3b0efbfba335" />
 
-3. Press F3 and search for import re asset, the install option should come up.
+3. Press F3 and search for "import re asset", the install option should come up.
 
 <img width="648" height="354" alt="Image" src="https://github.com/user-attachments/assets/2a7ef135-5119-43f6-ac7b-f1de17cab5d8" />
 
 Pick the downloaded file and it should install.
 
-You can open the newly installed asset library from File > New > RE Assets.
+You can open the newly installed asset library from **File > New > RE Assets**.
