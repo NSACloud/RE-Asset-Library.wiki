@@ -4,6 +4,8 @@ For this reason, you may want to manually install an asset library.
 
 Make sure you're on the latest version of both RE Mesh Editor and RE Asset Library.
 ## Downloads
+[RE Asset Library Download Mirror (Main Site)](http://nsa-cloud.brutsches.com)
+
 [RE Asset Library Download Mirror (Dropbox)](https://www.dropbox.com/scl/fo/takk56cl97gztq9vak0vj/AJ-yHqNEZrEsM2NElJA90yo?rlkey=keypohh6mbicv4y36hecr9vz8&st=5ixrge3o&dl=0)
 
 **Do not install .reassetlib files from places other than mirrors linked above.**
